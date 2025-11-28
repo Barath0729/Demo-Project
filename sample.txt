@@ -1,1 +1,2 @@
 This is My New Activity.
+New Merge Request
